@@ -57,6 +57,8 @@ Do not double-click `setup.cmd`: Windows may block a double-clicked file that ca
 bash setup.sh
 ```
 
+No `unzip` on Linux? Extract the ZIP with `python3 -m zipfile -e aws-sbg-studyjam-strands-beginner.zip .`
+
 The setup installs everything the project needs, including Python, without touching the Python you already have. It then tests the project, asks for the server address and key from the organisers, and asks the agent one question.
 
 **No server address or key yet?** Press Enter to skip; the setup still finishes and `run.py --check` works without them. Once you have them, add them in one of two ways:
@@ -137,6 +139,10 @@ Ask `"what food do you have?"` first. The agent does not know, because its menu 
 3. Replace the `TODO 2` text with your own words: what the tool does, and when to use it.
 4. Switch it on in `agent/agent.py`, the same way as step 1.
 5. Ask `"I want something spicy"`. You should see `Tool call: search_menu(...)`.
+
+**Asking in Indonesian?** The menu is written in English. Add "The query must be in English." to your description, so the agent searches for `spicy` instead of `pedas`.
+
+**See `unrecognized tool specification`?** `@tool` is missing above the function, or it still has a `#` in front of it.
 
 ---
 

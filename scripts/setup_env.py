@@ -17,6 +17,9 @@ EXAMPLE = ROOT / "agent" / ".env.example"
 # Where the values often end up by mistake; Notepad likes to add ".txt".
 MISPLACED = [ROOT / "agent" / ".env.txt", ROOT / ".env.txt", ROOT / ".env"]
 
+# OpenRouter needs a model name. This one picks any free model.
+OPENROUTER_MODEL = "openrouter/free"
+
 LABELS = {
     "LLM_BASE_URL": "Alamat server dari panitia (LLM_BASE_URL)",
     "LLM_API_KEY": "Key dari panitia (LLM_API_KEY)",
@@ -40,6 +43,8 @@ def clean(key: str, value: str) -> str:
     value = re.sub(rf"^\s*{key}\s*=", "", value).strip().strip("\"'").strip()
     if key == "LLM_API_KEY":
         return re.sub(r"^Bearer\s+", "", value, flags=re.IGNORECASE)
+    if key != "LLM_BASE_URL":
+        return value
     value = re.sub(r"/chat/completions/?$", "", value).rstrip("/")
     if value and "://" not in value:
         is_local = value.startswith(("localhost", "127."))
@@ -58,6 +63,17 @@ def set_value(text: str, key: str, value: str) -> str:
         rf"^[ \t]*{key}[ \t]*=.*$", lambda _: line, text, flags=re.MULTILINE
     )
     return text if count else f"{text.rstrip()}\n{line}\n"
+
+
+def choose_model(text: str) -> str:
+    """Fill in a model for OpenRouter. Other servers use the project's default."""
+    on_openrouter = "openrouter.ai" in get_value(text, "LLM_BASE_URL")
+    model = get_value(text, "LLM_MODEL")
+    if on_openrouter and not model:
+        return set_value(text, "LLM_MODEL", OPENROUTER_MODEL)
+    if not on_openrouter and model == OPENROUTER_MODEL:
+        return set_value(text, "LLM_MODEL", "")  # left over from OpenRouter
+    return text
 
 
 def is_complete(text: str) -> bool:
@@ -122,6 +138,7 @@ def print_how_to_fill() -> None:
     print("Setelah mendapat alamat server dan key, pilih salah satu:")
     print(f"  - jalankan: {command('scripts/setup_env.py')}")
     print("  - atau isi LLM_BASE_URL dan LLM_API_KEY di file agent/.env, lalu simpan")
+    print(f"    (khusus OpenRouter, isi juga LLM_MODEL={OPENROUTER_MODEL})")
 
 
 def main() -> int:
@@ -142,6 +159,8 @@ def main() -> int:
 
     works = False
     while is_complete(text):
+        text = choose_model(text)
+        save(text)
         works = live_test()
         if works or not can_ask:
             break

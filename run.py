@@ -146,6 +146,8 @@ def main() -> int:
     parser.add_argument("--json", action="store_true", help="print JSON")
     args = parser.parse_args()
 
+    # Older Windows encodings cannot write emoji to a file; print "?" instead.
+    sys.stdout.reconfigure(errors="replace")
     load_env()
     if args.check:
         return check()
