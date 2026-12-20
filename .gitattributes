@@ -1,0 +1,6 @@
+# Keep the setup scripts runnable no matter which OS cloned the repo.
+*.sh  text eol=lf
+*.cmd text eol=crlf
+
+# Git can mistake PDFs for text and corrupt them on Windows.
+*.pdf binary

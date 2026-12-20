@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets — only the .example file is committed
+agent/.env
+.env.txt
+.env
+
+# Editor noise
+.DS_Store
+
+# Vector store build artifact — rebuilt from data/menu.pdf automatically
+data/menu_index.json
