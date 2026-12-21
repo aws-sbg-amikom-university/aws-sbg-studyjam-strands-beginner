@@ -1,0 +1,2516 @@
+{
+  "program": {
+    "name": "Nirmala Member",
+    "period": {
+      "from": "2026-11-01",
+      "to": "2026-11-30"
+    },
+    "earn_rule": "1 point for every Rp 1.000 paid (after discount), rounded down",
+    "coupons": [
+      {
+        "code": "POTONG5K",
+        "points": 50,
+        "discount": 5000,
+        "description": "Rp 5.000 off one order"
+      },
+      {
+        "code": "POTONG10K",
+        "points": 90,
+        "discount": 10000,
+        "description": "Rp 10.000 off one order"
+      },
+      {
+        "code": "POTONG20K",
+        "points": 160,
+        "discount": 20000,
+        "description": "Rp 20.000 off one order"
+      }
+    ]
+  },
+  "members": [
+    {
+      "member_id": "NRM-001",
+      "name": "Budi Santoso",
+      "joined": "2025-02-10",
+      "points_on_1_november": 132,
+      "points_balance": 466,
+      "transactions": [
+        {
+          "transaction_id": "TRX-0004",
+          "date": "2026-11-01",
+          "time": "12:35",
+          "items": [
+            {
+              "name": "Ayam Bakar Kecap",
+              "qty": 1,
+              "price": 28000
+            },
+            {
+              "name": "Wedang Jahe",
+              "qty": 1,
+              "price": 10000
+            },
+            {
+              "name": "Tempe Mendoan",
+              "qty": 1,
+              "price": 10000
+            }
+          ],
+          "subtotal": 48000,
+          "coupon": null,
+          "discount": 0,
+          "total": 48000,
+          "points_earned": 48,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0011",
+          "date": "2026-11-03",
+          "time": "19:00",
+          "items": [
+            {
+              "name": "Ayam Bakar Kecap",
+              "qty": 1,
+              "price": 28000
+            },
+            {
+              "name": "Wedang Jahe",
+              "qty": 1,
+              "price": 10000
+            }
+          ],
+          "subtotal": 38000,
+          "coupon": null,
+          "discount": 0,
+          "total": 38000,
+          "points_earned": 38,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0016",
+          "date": "2026-11-06",
+          "time": "19:30",
+          "items": [
+            {
+              "name": "Ayam Bakar Kecap",
+              "qty": 1,
+              "price": 28000
+            },
+            {
+              "name": "Wedang Jahe",
+              "qty": 1,
+              "price": 10000
+            },
+            {
+              "name": "Kerupuk Udang",
+              "qty": 2,
+              "price": 6000
+            }
+          ],
+          "subtotal": 50000,
+          "coupon": null,
+          "discount": 0,
+          "total": 50000,
+          "points_earned": 50,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0033",
+          "date": "2026-11-11",
+          "time": "19:05",
+          "items": [
+            {
+              "name": "Ayam Goreng Lengkuas",
+              "qty": 1,
+              "price": 26000
+            },
+            {
+              "name": "Kerupuk Udang",
+              "qty": 1,
+              "price": 6000
+            }
+          ],
+          "subtotal": 32000,
+          "coupon": null,
+          "discount": 0,
+          "total": 32000,
+          "points_earned": 32,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0035",
+          "date": "2026-11-12",
+          "time": "18:00",
+          "items": [
+            {
+              "name": "Mie Goreng Jawa",
+              "qty": 1,
+              "price": 20000
+            },
+            {
+              "name": "Wedang Jahe",
+              "qty": 2,
+              "price": 10000
+            },
+            {
+              "name": "Ayam Goreng Lengkuas",
+              "qty": 1,
+              "price": 26000
+            }
+          ],
+          "subtotal": 66000,
+          "coupon": null,
+          "discount": 0,
+          "total": 66000,
+          "points_earned": 66,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0055",
+          "date": "2026-11-20",
+          "time": "17:15",
+          "items": [
+            {
+              "name": "Ayam Bakar Kecap",
+              "qty": 1,
+              "price": 28000
+            },
+            {
+              "name": "Es Jeruk",
+              "qty": 1,
+              "price": 8000
+            },
+            {
+              "name": "Nasi Uduk Telur",
+              "qty": 1,
+              "price": 14000
+            },
+            {
+              "name": "Wedang Jahe",
+              "qty": 1,
+              "price": 10000
+            },
+            {
+              "name": "Bakwan Sayur",
+              "qty": 1,
+              "price": 8000
+            }
+          ],
+          "subtotal": 68000,
+          "coupon": "POTONG20K",
+          "discount": 20000,
+          "total": 48000,
+          "points_earned": 48,
+          "points_used": 160
+        },
+        {
+          "transaction_id": "TRX-0070",
+          "date": "2026-11-26",
+          "time": "19:45",
+          "items": [
+            {
+              "name": "Ayam Bakar Kecap",
+              "qty": 1,
+              "price": 28000
+            },
+            {
+              "name": "Es Jeruk",
+              "qty": 1,
+              "price": 8000
+            },
+            {
+              "name": "Nasi Uduk Telur",
+              "qty": 1,
+              "price": 14000
+            },
+            {
+              "name": "Tempe Mendoan",
+              "qty": 1,
+              "price": 10000
+            }
+          ],
+          "subtotal": 60000,
+          "coupon": null,
+          "discount": 0,
+          "total": 60000,
+          "points_earned": 60,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0073",
+          "date": "2026-11-27",
+          "time": "20:40",
+          "items": [
+            {
+              "name": "Ayam Bakar Kecap",
+              "qty": 3,
+              "price": 28000
+            },
+            {
+              "name": "Wedang Jahe",
+              "qty": 3,
+              "price": 10000
+            },
+            {
+              "name": "Ayam Goreng Lengkuas",
+              "qty": 1,
+              "price": 26000
+            },
+            {
+              "name": "Pisang Goreng Keju",
+              "qty": 1,
+              "price": 12000
+            }
+          ],
+          "subtotal": 152000,
+          "coupon": null,
+          "discount": 0,
+          "total": 152000,
+          "points_earned": 152,
+          "points_used": 0
+        }
+      ]
+    },
+    {
+      "member_id": "NRM-002",
+      "name": "Siti Rahmawati",
+      "joined": "2025-04-22",
+      "points_on_1_november": 85,
+      "points_balance": 411,
+      "transactions": [
+        {
+          "transaction_id": "TRX-0018",
+          "date": "2026-11-06",
+          "time": "20:15",
+          "items": [
+            {
+              "name": "Nasi Uduk Telur",
+              "qty": 1,
+              "price": 14000
+            },
+            {
+              "name": "Bakwan Sayur",
+              "qty": 1,
+              "price": 8000
+            },
+            {
+              "name": "Pisang Goreng Keju",
+              "qty": 1,
+              "price": 12000
+            }
+          ],
+          "subtotal": 34000,
+          "coupon": null,
+          "discount": 0,
+          "total": 34000,
+          "points_earned": 34,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0025",
+          "date": "2026-11-09",
+          "time": "11:10",
+          "items": [
+            {
+              "name": "Bakso Sapi",
+              "qty": 1,
+              "price": 15000
+            },
+            {
+              "name": "Ayam Goreng Lengkuas",
+              "qty": 1,
+              "price": 26000
+            },
+            {
+              "name": "Es Jeruk",
+              "qty": 1,
+              "price": 8000
+            },
+            {
+              "name": "Ayam Bakar Kecap",
+              "qty": 1,
+              "price": 28000
+            },
+            {
+              "name": "Wedang Jahe",
+              "qty": 1,
+              "price": 10000
+            },
+            {
+              "name": "Bakwan Sayur",
+              "qty": 1,
+              "price": 8000
+            }
+          ],
+          "subtotal": 95000,
+          "coupon": "POTONG10K",
+          "discount": 10000,
+          "total": 85000,
+          "points_earned": 85,
+          "points_used": 90
+        },
+        {
+          "transaction_id": "TRX-0030",
+          "date": "2026-11-10",
+          "time": "20:25",
+          "items": [
+            {
+              "name": "Ayam Bakar Kecap",
+              "qty": 2,
+              "price": 28000
+            },
+            {
+              "name": "Wedang Jahe",
+              "qty": 1,
+              "price": 10000
+            },
+            {
+              "name": "Bakwan Sayur",
+              "qty": 1,
+              "price": 8000
+            }
+          ],
+          "subtotal": 74000,
+          "coupon": null,
+          "discount": 0,
+          "total": 74000,
+          "points_earned": 74,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0049",
+          "date": "2026-11-17",
+          "time": "18:30",
+          "items": [
+            {
+              "name": "Ayam Bakar Kecap",
+              "qty": 1,
+              "price": 28000
+            },
+            {
+              "name": "Tempe Mendoan",
+              "qty": 1,
+              "price": 10000
+            }
+          ],
+          "subtotal": 38000,
+          "coupon": null,
+          "discount": 0,
+          "total": 38000,
+          "points_earned": 38,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0063",
+          "date": "2026-11-23",
+          "time": "18:05",
+          "items": [
+            {
+              "name": "Ayam Bakar Kecap",
+              "qty": 1,
+              "price": 28000
+            },
+            {
+              "name": "Kopi Tubruk",
+              "qty": 1,
+              "price": 9000
+            },
+            {
+              "name": "Nasi Goreng Spesial",
+              "qty": 1,
+              "price": 22000
+            },
+            {
+              "name": "Es Teh Manis",
+              "qty": 1,
+              "price": 5000
+            },
+            {
+              "name": "Kerupuk Udang",
+              "qty": 1,
+              "price": 6000
+            },
+            {
+              "name": "Bakwan Sayur",
+              "qty": 1,
+              "price": 8000
+            }
+          ],
+          "subtotal": 78000,
+          "coupon": null,
+          "discount": 0,
+          "total": 78000,
+          "points_earned": 78,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0075",
+          "date": "2026-11-29",
+          "time": "13:25",
+          "items": [
+            {
+              "name": "Nasi Goreng Spesial",
+              "qty": 1,
+              "price": 22000
+            },
+            {
+              "name": "Wedang Jahe",
+              "qty": 2,
+              "price": 10000
+            },
+            {
+              "name": "Ayam Bakar Kecap",
+              "qty": 2,
+              "price": 28000
+            },
+            {
+              "name": "Kopi Tubruk",
+              "qty": 1,
+              "price": 9000
+            }
+          ],
+          "subtotal": 107000,
+          "coupon": null,
+          "discount": 0,
+          "total": 107000,
+          "points_earned": 107,
+          "points_used": 0
+        }
+      ]
+    },
+    {
+      "member_id": "NRM-003",
+      "name": "Andi Pratama",
+      "joined": "2025-06-03",
+      "points_on_1_november": 47,
+      "points_balance": 125,
+      "transactions": [
+        {
+          "transaction_id": "TRX-0021",
+          "date": "2026-11-07",
+          "time": "19:05",
+          "items": [
+            {
+              "name": "Soto Ayam",
+              "qty": 2,
+              "price": 18000
+            },
+            {
+              "name": "Kopi Tubruk",
+              "qty": 1,
+              "price": 9000
+            },
+            {
+              "name": "Wedang Jahe",
+              "qty": 1,
+              "price": 10000
+            },
+            {
+              "name": "Bakwan Sayur",
+              "qty": 1,
+              "price": 8000
+            }
+          ],
+          "subtotal": 63000,
+          "coupon": null,
+          "discount": 0,
+          "total": 63000,
+          "points_earned": 63,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0028",
+          "date": "2026-11-10",
+          "time": "13:30",
+          "items": [
+            {
+              "name": "Nasi Uduk Telur",
+              "qty": 1,
+              "price": 14000
+            },
+            {
+              "name": "Wedang Jahe",
+              "qty": 3,
+              "price": 10000
+            },
+            {
+              "name": "Ayam Bakar Kecap",
+              "qty": 1,
+              "price": 28000
+            },
+            {
+              "name": "Soto Ayam",
+              "qty": 1,
+              "price": 18000
+            }
+          ],
+          "subtotal": 90000,
+          "coupon": null,
+          "discount": 0,
+          "total": 90000,
+          "points_earned": 90,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0045",
+          "date": "2026-11-15",
+          "time": "11:50",
+          "items": [
+            {
+              "name": "Wedang Jahe",
+              "qty": 1,
+              "price": 10000
+            },
+            {
+              "name": "Kerupuk Udang",
+              "qty": 1,
+              "price": 6000
+            }
+          ],
+          "subtotal": 16000,
+          "coupon": "POTONG5K",
+          "discount": 5000,
+          "total": 11000,
+          "points_earned": 11,
+          "points_used": 50
+        },
+        {
+          "transaction_id": "TRX-0068",
+          "date": "2026-11-26",
+          "time": "11:25",
+          "items": [
+            {
+              "name": "Soto Ayam",
+              "qty": 2,
+              "price": 18000
+            },
+            {
+              "name": "Wedang Jahe",
+              "qty": 2,
+              "price": 10000
+            },
+            {
+              "name": "Mie Goreng Jawa",
+              "qty": 2,
+              "price": 20000
+            },
+            {
+              "name": "Kopi Tubruk",
+              "qty": 1,
+              "price": 9000
+            },
+            {
+              "name": "Pisang Goreng Keju",
+              "qty": 1,
+              "price": 12000
+            }
+          ],
+          "subtotal": 117000,
+          "coupon": "POTONG20K",
+          "discount": 20000,
+          "total": 97000,
+          "points_earned": 97,
+          "points_used": 160
+        },
+        {
+          "transaction_id": "TRX-0071",
+          "date": "2026-11-27",
+          "time": "18:25",
+          "items": [
+            {
+              "name": "Soto Ayam",
+              "qty": 1,
+              "price": 18000
+            },
+            {
+              "name": "Kopi Tubruk",
+              "qty": 1,
+              "price": 9000
+            }
+          ],
+          "subtotal": 27000,
+          "coupon": null,
+          "discount": 0,
+          "total": 27000,
+          "points_earned": 27,
+          "points_used": 0
+        }
+      ]
+    },
+    {
+      "member_id": "NRM-004",
+      "name": "Rina Wulandari",
+      "joined": "2025-07-19",
+      "points_on_1_november": 160,
+      "points_balance": 268,
+      "transactions": [
+        {
+          "transaction_id": "TRX-0006",
+          "date": "2026-11-01",
+          "time": "17:35",
+          "items": [
+            {
+              "name": "Kopi Tubruk",
+              "qty": 1,
+              "price": 9000
+            },
+            {
+              "name": "Pisang Goreng Keju",
+              "qty": 1,
+              "price": 12000
+            },
+            {
+              "name": "Tempe Mendoan",
+              "qty": 1,
+              "price": 10000
+            }
+          ],
+          "subtotal": 31000,
+          "coupon": "POTONG10K",
+          "discount": 10000,
+          "total": 21000,
+          "points_earned": 21,
+          "points_used": 90
+        },
+        {
+          "transaction_id": "TRX-0014",
+          "date": "2026-11-06",
+          "time": "12:35",
+          "items": [
+            {
+              "name": "Nasi Uduk Telur",
+              "qty": 2,
+              "price": 14000
+            },
+            {
+              "name": "Es Teh Manis",
+              "qty": 1,
+              "price": 5000
+            },
+            {
+              "name": "Kopi Tubruk",
+              "qty": 1,
+              "price": 9000
+            }
+          ],
+          "subtotal": 42000,
+          "coupon": null,
+          "discount": 0,
+          "total": 42000,
+          "points_earned": 42,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0024",
+          "date": "2026-11-08",
+          "time": "13:55",
+          "items": [
+            {
+              "name": "Bakso Sapi",
+              "qty": 1,
+              "price": 15000
+            },
+            {
+              "name": "Es Teh Manis",
+              "qty": 1,
+              "price": 5000
+            },
+            {
+              "name": "Kerupuk Udang",
+              "qty": 1,
+              "price": 6000
+            }
+          ],
+          "subtotal": 26000,
+          "coupon": null,
+          "discount": 0,
+          "total": 26000,
+          "points_earned": 26,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0034",
+          "date": "2026-11-12",
+          "time": "12:50",
+          "items": [
+            {
+              "name": "Bakso Sapi",
+              "qty": 3,
+              "price": 15000
+            },
+            {
+              "name": "Kopi Tubruk",
+              "qty": 3,
+              "price": 9000
+            }
+          ],
+          "subtotal": 72000,
+          "coupon": null,
+          "discount": 0,
+          "total": 72000,
+          "points_earned": 72,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0048",
+          "date": "2026-11-17",
+          "time": "17:30",
+          "items": [
+            {
+              "name": "Bakso Sapi",
+              "qty": 1,
+              "price": 15000
+            },
+            {
+              "name": "Kopi Tubruk",
+              "qty": 2,
+              "price": 9000
+            },
+            {
+              "name": "Kerupuk Udang",
+              "qty": 1,
+              "price": 6000
+            }
+          ],
+          "subtotal": 39000,
+          "coupon": null,
+          "discount": 0,
+          "total": 39000,
+          "points_earned": 39,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0066",
+          "date": "2026-11-24",
+          "time": "12:15",
+          "items": [
+            {
+              "name": "Bakso Sapi",
+              "qty": 1,
+              "price": 15000
+            },
+            {
+              "name": "Es Teh Manis",
+              "qty": 1,
+              "price": 5000
+            },
+            {
+              "name": "Ayam Goreng Lengkuas",
+              "qty": 1,
+              "price": 26000
+            },
+            {
+              "name": "Kopi Tubruk",
+              "qty": 1,
+              "price": 9000
+            },
+            {
+              "name": "Pisang Goreng Keju",
+              "qty": 1,
+              "price": 12000
+            }
+          ],
+          "subtotal": 67000,
+          "coupon": "POTONG20K",
+          "discount": 20000,
+          "total": 47000,
+          "points_earned": 47,
+          "points_used": 160
+        },
+        {
+          "transaction_id": "TRX-0078",
+          "date": "2026-11-30",
+          "time": "20:00",
+          "items": [
+            {
+              "name": "Ayam Bakar Kecap",
+              "qty": 1,
+              "price": 28000
+            },
+            {
+              "name": "Es Teh Manis",
+              "qty": 2,
+              "price": 5000
+            },
+            {
+              "name": "Nasi Goreng Spesial",
+              "qty": 1,
+              "price": 22000
+            },
+            {
+              "name": "Bakso Sapi",
+              "qty": 1,
+              "price": 15000
+            },
+            {
+              "name": "Kopi Tubruk",
+              "qty": 2,
+              "price": 9000
+            },
+            {
+              "name": "Soto Ayam",
+              "qty": 1,
+              "price": 18000
+            }
+          ],
+          "subtotal": 111000,
+          "coupon": null,
+          "discount": 0,
+          "total": 111000,
+          "points_earned": 111,
+          "points_used": 0
+        }
+      ]
+    },
+    {
+      "member_id": "NRM-005",
+      "name": "Agus Setiawan",
+      "joined": "2025-09-01",
+      "points_on_1_november": 12,
+      "points_balance": 235,
+      "transactions": [
+        {
+          "transaction_id": "TRX-0008",
+          "date": "2026-11-02",
+          "time": "18:35",
+          "items": [
+            {
+              "name": "Bakso Sapi",
+              "qty": 1,
+              "price": 15000
+            },
+            {
+              "name": "Es Teh Manis",
+              "qty": 2,
+              "price": 5000
+            },
+            {
+              "name": "Soto Ayam",
+              "qty": 1,
+              "price": 18000
+            },
+            {
+              "name": "Bakwan Sayur",
+              "qty": 2,
+              "price": 8000
+            }
+          ],
+          "subtotal": 59000,
+          "coupon": null,
+          "discount": 0,
+          "total": 59000,
+          "points_earned": 59,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0015",
+          "date": "2026-11-06",
+          "time": "18:20",
+          "items": [
+            {
+              "name": "Bakso Sapi",
+              "qty": 1,
+              "price": 15000
+            },
+            {
+              "name": "Es Teh Manis",
+              "qty": 3,
+              "price": 5000
+            },
+            {
+              "name": "Ayam Goreng Lengkuas",
+              "qty": 2,
+              "price": 26000
+            },
+            {
+              "name": "Kerupuk Udang",
+              "qty": 1,
+              "price": 6000
+            }
+          ],
+          "subtotal": 88000,
+          "coupon": null,
+          "discount": 0,
+          "total": 88000,
+          "points_earned": 88,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0022",
+          "date": "2026-11-07",
+          "time": "20:40",
+          "items": [
+            {
+              "name": "Bakso Sapi",
+              "qty": 3,
+              "price": 15000
+            },
+            {
+              "name": "Gado-Gado",
+              "qty": 1,
+              "price": 17000
+            },
+            {
+              "name": "Es Jeruk",
+              "qty": 1,
+              "price": 8000
+            },
+            {
+              "name": "Kerupuk Udang",
+              "qty": 1,
+              "price": 6000
+            }
+          ],
+          "subtotal": 76000,
+          "coupon": null,
+          "discount": 0,
+          "total": 76000,
+          "points_earned": 76,
+          "points_used": 0
+        }
+      ]
+    },
+    {
+      "member_id": "NRM-006",
+      "name": "Putri Ayu Ningsih",
+      "joined": "2025-10-15",
+      "points_on_1_november": 64,
+      "points_balance": 221,
+      "transactions": [
+        {
+          "transaction_id": "TRX-0012",
+          "date": "2026-11-04",
+          "time": "20:05",
+          "items": [
+            {
+              "name": "Bakso Sapi",
+              "qty": 1,
+              "price": 15000
+            },
+            {
+              "name": "Wedang Jahe",
+              "qty": 2,
+              "price": 10000
+            },
+            {
+              "name": "Ayam Bakar Kecap",
+              "qty": 1,
+              "price": 28000
+            },
+            {
+              "name": "Bakwan Sayur",
+              "qty": 1,
+              "price": 8000
+            }
+          ],
+          "subtotal": 71000,
+          "coupon": null,
+          "discount": 0,
+          "total": 71000,
+          "points_earned": 71,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0038",
+          "date": "2026-11-13",
+          "time": "13:40",
+          "items": [
+            {
+              "name": "Ayam Goreng Lengkuas",
+              "qty": 1,
+              "price": 26000
+            },
+            {
+              "name": "Es Jeruk",
+              "qty": 1,
+              "price": 8000
+            },
+            {
+              "name": "Tempe Mendoan",
+              "qty": 2,
+              "price": 10000
+            }
+          ],
+          "subtotal": 54000,
+          "coupon": null,
+          "discount": 0,
+          "total": 54000,
+          "points_earned": 54,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0047",
+          "date": "2026-11-17",
+          "time": "12:35",
+          "items": [
+            {
+              "name": "Ayam Bakar Kecap",
+              "qty": 3,
+              "price": 28000
+            },
+            {
+              "name": "Wedang Jahe",
+              "qty": 1,
+              "price": 10000
+            },
+            {
+              "name": "Es Jeruk",
+              "qty": 2,
+              "price": 8000
+            }
+          ],
+          "subtotal": 110000,
+          "coupon": null,
+          "discount": 0,
+          "total": 110000,
+          "points_earned": 110,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0054",
+          "date": "2026-11-19",
+          "time": "13:00",
+          "items": [
+            {
+              "name": "Nasi Uduk Telur",
+              "qty": 1,
+              "price": 14000
+            },
+            {
+              "name": "Es Jeruk",
+              "qty": 1,
+              "price": 8000
+            }
+          ],
+          "subtotal": 22000,
+          "coupon": "POTONG10K",
+          "discount": 10000,
+          "total": 12000,
+          "points_earned": 12,
+          "points_used": 90
+        }
+      ]
+    },
+    {
+      "member_id": "NRM-007",
+      "name": "Fajar Nugroho",
+      "joined": "2025-12-05",
+      "points_on_1_november": 98,
+      "points_balance": 503,
+      "transactions": [
+        {
+          "transaction_id": "TRX-0003",
+          "date": "2026-11-01",
+          "time": "12:25",
+          "items": [
+            {
+              "name": "Bakso Sapi",
+              "qty": 1,
+              "price": 15000
+            },
+            {
+              "name": "Es Jeruk",
+              "qty": 1,
+              "price": 8000
+            }
+          ],
+          "subtotal": 23000,
+          "coupon": null,
+          "discount": 0,
+          "total": 23000,
+          "points_earned": 23,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0010",
+          "date": "2026-11-03",
+          "time": "17:05",
+          "items": [
+            {
+              "name": "Bakso Sapi",
+              "qty": 1,
+              "price": 15000
+            },
+            {
+              "name": "Wedang Jahe",
+              "qty": 1,
+              "price": 10000
+            },
+            {
+              "name": "Es Jeruk",
+              "qty": 1,
+              "price": 8000
+            },
+            {
+              "name": "Pisang Goreng Keju",
+              "qty": 1,
+              "price": 12000
+            }
+          ],
+          "subtotal": 45000,
+          "coupon": null,
+          "discount": 0,
+          "total": 45000,
+          "points_earned": 45,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0029",
+          "date": "2026-11-10",
+          "time": "19:30",
+          "items": [
+            {
+              "name": "Wedang Jahe",
+              "qty": 1,
+              "price": 10000
+            },
+            {
+              "name": "Nasi Goreng Spesial",
+              "qty": 1,
+              "price": 22000
+            },
+            {
+              "name": "Es Jeruk",
+              "qty": 1,
+              "price": 8000
+            },
+            {
+              "name": "Pisang Goreng Keju",
+              "qty": 1,
+              "price": 12000
+            }
+          ],
+          "subtotal": 52000,
+          "coupon": null,
+          "discount": 0,
+          "total": 52000,
+          "points_earned": 52,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0036",
+          "date": "2026-11-12",
+          "time": "19:00",
+          "items": [
+            {
+              "name": "Bakso Sapi",
+              "qty": 2,
+              "price": 15000
+            },
+            {
+              "name": "Es Jeruk",
+              "qty": 2,
+              "price": 8000
+            },
+            {
+              "name": "Ayam Goreng Lengkuas",
+              "qty": 1,
+              "price": 26000
+            },
+            {
+              "name": "Wedang Jahe",
+              "qty": 1,
+              "price": 10000
+            },
+            {
+              "name": "Kerupuk Udang",
+              "qty": 1,
+              "price": 6000
+            }
+          ],
+          "subtotal": 88000,
+          "coupon": null,
+          "discount": 0,
+          "total": 88000,
+          "points_earned": 88,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0039",
+          "date": "2026-11-13",
+          "time": "17:25",
+          "items": [
+            {
+              "name": "Bakso Sapi",
+              "qty": 1,
+              "price": 15000
+            },
+            {
+              "name": "Kopi Tubruk",
+              "qty": 1,
+              "price": 9000
+            }
+          ],
+          "subtotal": 24000,
+          "coupon": null,
+          "discount": 0,
+          "total": 24000,
+          "points_earned": 24,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0058",
+          "date": "2026-11-22",
+          "time": "17:30",
+          "items": [
+            {
+              "name": "Bakso Sapi",
+              "qty": 2,
+              "price": 15000
+            },
+            {
+              "name": "Es Jeruk",
+              "qty": 1,
+              "price": 8000
+            },
+            {
+              "name": "Mie Goreng Jawa",
+              "qty": 1,
+              "price": 20000
+            },
+            {
+              "name": "Kopi Tubruk",
+              "qty": 1,
+              "price": 9000
+            },
+            {
+              "name": "Es Teh Manis",
+              "qty": 1,
+              "price": 5000
+            },
+            {
+              "name": "Kerupuk Udang",
+              "qty": 1,
+              "price": 6000
+            }
+          ],
+          "subtotal": 78000,
+          "coupon": null,
+          "discount": 0,
+          "total": 78000,
+          "points_earned": 78,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0065",
+          "date": "2026-11-24",
+          "time": "11:05",
+          "items": [
+            {
+              "name": "Nasi Uduk Telur",
+              "qty": 2,
+              "price": 14000
+            },
+            {
+              "name": "Es Jeruk",
+              "qty": 2,
+              "price": 8000
+            },
+            {
+              "name": "Ayam Bakar Kecap",
+              "qty": 1,
+              "price": 28000
+            }
+          ],
+          "subtotal": 72000,
+          "coupon": null,
+          "discount": 0,
+          "total": 72000,
+          "points_earned": 72,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0077",
+          "date": "2026-11-29",
+          "time": "19:05",
+          "items": [
+            {
+              "name": "Bakso Sapi",
+              "qty": 1,
+              "price": 15000
+            },
+            {
+              "name": "Es Jeruk",
+              "qty": 1,
+              "price": 8000
+            }
+          ],
+          "subtotal": 23000,
+          "coupon": null,
+          "discount": 0,
+          "total": 23000,
+          "points_earned": 23,
+          "points_used": 0
+        }
+      ]
+    },
+    {
+      "member_id": "NRM-008",
+      "name": "Maya Kusuma",
+      "joined": "2026-01-20",
+      "points_on_1_november": 25,
+      "points_balance": 228,
+      "transactions": [
+        {
+          "transaction_id": "TRX-0005",
+          "date": "2026-11-01",
+          "time": "13:30",
+          "items": [
+            {
+              "name": "Mie Goreng Jawa",
+              "qty": 2,
+              "price": 20000
+            },
+            {
+              "name": "Es Jeruk",
+              "qty": 1,
+              "price": 8000
+            },
+            {
+              "name": "Es Teh Manis",
+              "qty": 1,
+              "price": 5000
+            },
+            {
+              "name": "Ayam Bakar Kecap",
+              "qty": 1,
+              "price": 28000
+            },
+            {
+              "name": "Wedang Jahe",
+              "qty": 1,
+              "price": 10000
+            },
+            {
+              "name": "Bakwan Sayur",
+              "qty": 1,
+              "price": 8000
+            }
+          ],
+          "subtotal": 99000,
+          "coupon": null,
+          "discount": 0,
+          "total": 99000,
+          "points_earned": 99,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0009",
+          "date": "2026-11-02",
+          "time": "20:35",
+          "items": [
+            {
+              "name": "Mie Goreng Jawa",
+              "qty": 2,
+              "price": 20000
+            },
+            {
+              "name": "Wedang Jahe",
+              "qty": 2,
+              "price": 10000
+            },
+            {
+              "name": "Bakwan Sayur",
+              "qty": 1,
+              "price": 8000
+            }
+          ],
+          "subtotal": 68000,
+          "coupon": null,
+          "discount": 0,
+          "total": 68000,
+          "points_earned": 68,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0023",
+          "date": "2026-11-08",
+          "time": "12:00",
+          "items": [
+            {
+              "name": "Mie Goreng Jawa",
+              "qty": 1,
+              "price": 20000
+            },
+            {
+              "name": "Wedang Jahe",
+              "qty": 1,
+              "price": 10000
+            },
+            {
+              "name": "Kerupuk Udang",
+              "qty": 1,
+              "price": 6000
+            }
+          ],
+          "subtotal": 36000,
+          "coupon": null,
+          "discount": 0,
+          "total": 36000,
+          "points_earned": 36,
+          "points_used": 0
+        }
+      ]
+    },
+    {
+      "member_id": "NRM-009",
+      "name": "Rizky Ramadhan",
+      "joined": "2026-02-14",
+      "points_on_1_november": 51,
+      "points_balance": 300,
+      "transactions": [
+        {
+          "transaction_id": "TRX-0026",
+          "date": "2026-11-09",
+          "time": "17:55",
+          "items": [
+            {
+              "name": "Soto Ayam",
+              "qty": 1,
+              "price": 18000
+            },
+            {
+              "name": "Wedang Jahe",
+              "qty": 2,
+              "price": 10000
+            },
+            {
+              "name": "Nasi Uduk Telur",
+              "qty": 1,
+              "price": 14000
+            }
+          ],
+          "subtotal": 52000,
+          "coupon": null,
+          "discount": 0,
+          "total": 52000,
+          "points_earned": 52,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0037",
+          "date": "2026-11-13",
+          "time": "12:35",
+          "items": [
+            {
+              "name": "Mie Goreng Jawa",
+              "qty": 1,
+              "price": 20000
+            }
+          ],
+          "subtotal": 20000,
+          "coupon": null,
+          "discount": 0,
+          "total": 20000,
+          "points_earned": 20,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0043",
+          "date": "2026-11-14",
+          "time": "17:25",
+          "items": [
+            {
+              "name": "Soto Ayam",
+              "qty": 1,
+              "price": 18000
+            },
+            {
+              "name": "Wedang Jahe",
+              "qty": 1,
+              "price": 10000
+            }
+          ],
+          "subtotal": 28000,
+          "coupon": null,
+          "discount": 0,
+          "total": 28000,
+          "points_earned": 28,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0056",
+          "date": "2026-11-20",
+          "time": "19:15",
+          "items": [
+            {
+              "name": "Soto Ayam",
+              "qty": 1,
+              "price": 18000
+            },
+            {
+              "name": "Kopi Tubruk",
+              "qty": 1,
+              "price": 9000
+            },
+            {
+              "name": "Tempe Mendoan",
+              "qty": 1,
+              "price": 10000
+            },
+            {
+              "name": "Pisang Goreng Keju",
+              "qty": 1,
+              "price": 12000
+            }
+          ],
+          "subtotal": 49000,
+          "coupon": null,
+          "discount": 0,
+          "total": 49000,
+          "points_earned": 49,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0072",
+          "date": "2026-11-27",
+          "time": "18:40",
+          "items": [
+            {
+              "name": "Wedang Jahe",
+              "qty": 2,
+              "price": 10000
+            },
+            {
+              "name": "Ayam Goreng Lengkuas",
+              "qty": 1,
+              "price": 26000
+            },
+            {
+              "name": "Kerupuk Udang",
+              "qty": 2,
+              "price": 6000
+            }
+          ],
+          "subtotal": 58000,
+          "coupon": null,
+          "discount": 0,
+          "total": 58000,
+          "points_earned": 58,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0074",
+          "date": "2026-11-28",
+          "time": "20:05",
+          "items": [
+            {
+              "name": "Soto Ayam",
+              "qty": 2,
+              "price": 18000
+            },
+            {
+              "name": "Kerupuk Udang",
+              "qty": 1,
+              "price": 6000
+            }
+          ],
+          "subtotal": 42000,
+          "coupon": null,
+          "discount": 0,
+          "total": 42000,
+          "points_earned": 42,
+          "points_used": 0
+        }
+      ]
+    },
+    {
+      "member_id": "NRM-010",
+      "name": "Nur Aini",
+      "joined": "2026-03-30",
+      "points_on_1_november": 8,
+      "points_balance": 268,
+      "transactions": [
+        {
+          "transaction_id": "TRX-0019",
+          "date": "2026-11-07",
+          "time": "11:15",
+          "items": [
+            {
+              "name": "Ayam Bakar Kecap",
+              "qty": 1,
+              "price": 28000
+            },
+            {
+              "name": "Wedang Jahe",
+              "qty": 1,
+              "price": 10000
+            },
+            {
+              "name": "Tempe Mendoan",
+              "qty": 1,
+              "price": 10000
+            }
+          ],
+          "subtotal": 48000,
+          "coupon": null,
+          "discount": 0,
+          "total": 48000,
+          "points_earned": 48,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0040",
+          "date": "2026-11-13",
+          "time": "19:45",
+          "items": [
+            {
+              "name": "Ayam Goreng Lengkuas",
+              "qty": 1,
+              "price": 26000
+            },
+            {
+              "name": "Es Jeruk",
+              "qty": 1,
+              "price": 8000
+            },
+            {
+              "name": "Ayam Bakar Kecap",
+              "qty": 1,
+              "price": 28000
+            },
+            {
+              "name": "Es Teh Manis",
+              "qty": 1,
+              "price": 5000
+            }
+          ],
+          "subtotal": 67000,
+          "coupon": null,
+          "discount": 0,
+          "total": 67000,
+          "points_earned": 67,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0050",
+          "date": "2026-11-17",
+          "time": "19:40",
+          "items": [
+            {
+              "name": "Soto Ayam",
+              "qty": 1,
+              "price": 18000
+            },
+            {
+              "name": "Es Teh Manis",
+              "qty": 1,
+              "price": 5000
+            }
+          ],
+          "subtotal": 23000,
+          "coupon": null,
+          "discount": 0,
+          "total": 23000,
+          "points_earned": 23,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0059",
+          "date": "2026-11-22",
+          "time": "18:50",
+          "items": [
+            {
+              "name": "Soto Ayam",
+              "qty": 1,
+              "price": 18000
+            },
+            {
+              "name": "Es Jeruk",
+              "qty": 1,
+              "price": 8000
+            },
+            {
+              "name": "Ayam Bakar Kecap",
+              "qty": 2,
+              "price": 28000
+            },
+            {
+              "name": "Es Teh Manis",
+              "qty": 2,
+              "price": 5000
+            },
+            {
+              "name": "Nasi Uduk Telur",
+              "qty": 1,
+              "price": 14000
+            },
+            {
+              "name": "Kerupuk Udang",
+              "qty": 1,
+              "price": 6000
+            },
+            {
+              "name": "Tempe Mendoan",
+              "qty": 1,
+              "price": 10000
+            }
+          ],
+          "subtotal": 122000,
+          "coupon": null,
+          "discount": 0,
+          "total": 122000,
+          "points_earned": 122,
+          "points_used": 0
+        }
+      ]
+    },
+    {
+      "member_id": "NRM-011",
+      "name": "Hendra Wijaya",
+      "joined": "2026-05-11",
+      "points_on_1_november": 110,
+      "points_balance": 468,
+      "transactions": [
+        {
+          "transaction_id": "TRX-0002",
+          "date": "2026-11-01",
+          "time": "12:15",
+          "items": [
+            {
+              "name": "Nasi Goreng Spesial",
+              "qty": 1,
+              "price": 22000
+            },
+            {
+              "name": "Wedang Jahe",
+              "qty": 1,
+              "price": 10000
+            }
+          ],
+          "subtotal": 32000,
+          "coupon": null,
+          "discount": 0,
+          "total": 32000,
+          "points_earned": 32,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0031",
+          "date": "2026-11-11",
+          "time": "11:00",
+          "items": [
+            {
+              "name": "Ayam Goreng Lengkuas",
+              "qty": 1,
+              "price": 26000
+            },
+            {
+              "name": "Wedang Jahe",
+              "qty": 1,
+              "price": 10000
+            },
+            {
+              "name": "Kerupuk Udang",
+              "qty": 1,
+              "price": 6000
+            }
+          ],
+          "subtotal": 42000,
+          "coupon": null,
+          "discount": 0,
+          "total": 42000,
+          "points_earned": 42,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0042",
+          "date": "2026-11-14",
+          "time": "17:15",
+          "items": [
+            {
+              "name": "Mie Goreng Jawa",
+              "qty": 1,
+              "price": 20000
+            },
+            {
+              "name": "Wedang Jahe",
+              "qty": 3,
+              "price": 10000
+            },
+            {
+              "name": "Nasi Goreng Spesial",
+              "qty": 3,
+              "price": 22000
+            },
+            {
+              "name": "Es Teh Manis",
+              "qty": 1,
+              "price": 5000
+            },
+            {
+              "name": "Pisang Goreng Keju",
+              "qty": 1,
+              "price": 12000
+            }
+          ],
+          "subtotal": 133000,
+          "coupon": null,
+          "discount": 0,
+          "total": 133000,
+          "points_earned": 133,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0046",
+          "date": "2026-11-16",
+          "time": "12:50",
+          "items": [
+            {
+              "name": "Nasi Goreng Spesial",
+              "qty": 1,
+              "price": 22000
+            },
+            {
+              "name": "Wedang Jahe",
+              "qty": 1,
+              "price": 10000
+            }
+          ],
+          "subtotal": 32000,
+          "coupon": null,
+          "discount": 0,
+          "total": 32000,
+          "points_earned": 32,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0062",
+          "date": "2026-11-23",
+          "time": "12:40",
+          "items": [
+            {
+              "name": "Gado-Gado",
+              "qty": 1,
+              "price": 17000
+            },
+            {
+              "name": "Es Teh Manis",
+              "qty": 1,
+              "price": 5000
+            },
+            {
+              "name": "Nasi Goreng Spesial",
+              "qty": 3,
+              "price": 22000
+            },
+            {
+              "name": "Wedang Jahe",
+              "qty": 1,
+              "price": 10000
+            },
+            {
+              "name": "Kopi Tubruk",
+              "qty": 1,
+              "price": 9000
+            },
+            {
+              "name": "Pisang Goreng Keju",
+              "qty": 1,
+              "price": 12000
+            }
+          ],
+          "subtotal": 119000,
+          "coupon": null,
+          "discount": 0,
+          "total": 119000,
+          "points_earned": 119,
+          "points_used": 0
+        }
+      ]
+    },
+    {
+      "member_id": "NRM-012",
+      "name": "Lina Marlina",
+      "joined": "2026-06-25",
+      "points_on_1_november": 33,
+      "points_balance": 570,
+      "transactions": [
+        {
+          "transaction_id": "TRX-0007",
+          "date": "2026-11-02",
+          "time": "12:15",
+          "items": [
+            {
+              "name": "Ayam Goreng Lengkuas",
+              "qty": 1,
+              "price": 26000
+            },
+            {
+              "name": "Es Jeruk",
+              "qty": 1,
+              "price": 8000
+            }
+          ],
+          "subtotal": 34000,
+          "coupon": null,
+          "discount": 0,
+          "total": 34000,
+          "points_earned": 34,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0027",
+          "date": "2026-11-10",
+          "time": "11:10",
+          "items": [
+            {
+              "name": "Ayam Goreng Lengkuas",
+              "qty": 1,
+              "price": 26000
+            },
+            {
+              "name": "Es Teh Manis",
+              "qty": 1,
+              "price": 5000
+            },
+            {
+              "name": "Kerupuk Udang",
+              "qty": 1,
+              "price": 6000
+            },
+            {
+              "name": "Pisang Goreng Keju",
+              "qty": 1,
+              "price": 12000
+            }
+          ],
+          "subtotal": 49000,
+          "coupon": null,
+          "discount": 0,
+          "total": 49000,
+          "points_earned": 49,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0041",
+          "date": "2026-11-14",
+          "time": "12:10",
+          "items": [
+            {
+              "name": "Ayam Bakar Kecap",
+              "qty": 1,
+              "price": 28000
+            },
+            {
+              "name": "Es Jeruk",
+              "qty": 1,
+              "price": 8000
+            }
+          ],
+          "subtotal": 36000,
+          "coupon": null,
+          "discount": 0,
+          "total": 36000,
+          "points_earned": 36,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0052",
+          "date": "2026-11-18",
+          "time": "13:10",
+          "items": [
+            {
+              "name": "Bakso Sapi",
+              "qty": 1,
+              "price": 15000
+            },
+            {
+              "name": "Es Jeruk",
+              "qty": 2,
+              "price": 8000
+            },
+            {
+              "name": "Nasi Goreng Spesial",
+              "qty": 1,
+              "price": 22000
+            },
+            {
+              "name": "Kopi Tubruk",
+              "qty": 2,
+              "price": 9000
+            },
+            {
+              "name": "Ayam Goreng Lengkuas",
+              "qty": 1,
+              "price": 26000
+            },
+            {
+              "name": "Soto Ayam",
+              "qty": 1,
+              "price": 18000
+            }
+          ],
+          "subtotal": 115000,
+          "coupon": null,
+          "discount": 0,
+          "total": 115000,
+          "points_earned": 115,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0060",
+          "date": "2026-11-22",
+          "time": "19:30",
+          "items": [
+            {
+              "name": "Ayam Goreng Lengkuas",
+              "qty": 2,
+              "price": 26000
+            },
+            {
+              "name": "Es Jeruk",
+              "qty": 1,
+              "price": 8000
+            },
+            {
+              "name": "Wedang Jahe",
+              "qty": 1,
+              "price": 10000
+            },
+            {
+              "name": "Tempe Mendoan",
+              "qty": 1,
+              "price": 10000
+            },
+            {
+              "name": "Pisang Goreng Keju",
+              "qty": 1,
+              "price": 12000
+            }
+          ],
+          "subtotal": 92000,
+          "coupon": null,
+          "discount": 0,
+          "total": 92000,
+          "points_earned": 92,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0064",
+          "date": "2026-11-23",
+          "time": "19:45",
+          "items": [
+            {
+              "name": "Ayam Goreng Lengkuas",
+              "qty": 2,
+              "price": 26000
+            },
+            {
+              "name": "Es Jeruk",
+              "qty": 2,
+              "price": 8000
+            },
+            {
+              "name": "Soto Ayam",
+              "qty": 1,
+              "price": 18000
+            },
+            {
+              "name": "Kopi Tubruk",
+              "qty": 1,
+              "price": 9000
+            },
+            {
+              "name": "Pisang Goreng Keju",
+              "qty": 1,
+              "price": 12000
+            },
+            {
+              "name": "Kerupuk Udang",
+              "qty": 1,
+              "price": 6000
+            }
+          ],
+          "subtotal": 113000,
+          "coupon": null,
+          "discount": 0,
+          "total": 113000,
+          "points_earned": 113,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0067",
+          "date": "2026-11-24",
+          "time": "17:00",
+          "items": [
+            {
+              "name": "Ayam Goreng Lengkuas",
+              "qty": 2,
+              "price": 26000
+            },
+            {
+              "name": "Kopi Tubruk",
+              "qty": 2,
+              "price": 9000
+            },
+            {
+              "name": "Es Jeruk",
+              "qty": 1,
+              "price": 8000
+            },
+            {
+              "name": "Bakwan Sayur",
+              "qty": 1,
+              "price": 8000
+            },
+            {
+              "name": "Pisang Goreng Keju",
+              "qty": 1,
+              "price": 12000
+            }
+          ],
+          "subtotal": 98000,
+          "coupon": null,
+          "discount": 0,
+          "total": 98000,
+          "points_earned": 98,
+          "points_used": 0
+        }
+      ]
+    },
+    {
+      "member_id": "NRM-013",
+      "name": "Yoga Saputra",
+      "joined": "2026-08-08",
+      "points_on_1_november": 19,
+      "points_balance": 106,
+      "transactions": [
+        {
+          "transaction_id": "TRX-0001",
+          "date": "2026-11-01",
+          "time": "11:05",
+          "items": [
+            {
+              "name": "Ayam Goreng Lengkuas",
+              "qty": 2,
+              "price": 26000
+            },
+            {
+              "name": "Es Jeruk",
+              "qty": 1,
+              "price": 8000
+            }
+          ],
+          "subtotal": 60000,
+          "coupon": null,
+          "discount": 0,
+          "total": 60000,
+          "points_earned": 60,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0013",
+          "date": "2026-11-05",
+          "time": "19:20",
+          "items": [
+            {
+              "name": "Nasi Uduk Telur",
+              "qty": 1,
+              "price": 14000
+            },
+            {
+              "name": "Kopi Tubruk",
+              "qty": 1,
+              "price": 9000
+            },
+            {
+              "name": "Ayam Goreng Lengkuas",
+              "qty": 1,
+              "price": 26000
+            },
+            {
+              "name": "Kerupuk Udang",
+              "qty": 1,
+              "price": 6000
+            }
+          ],
+          "subtotal": 55000,
+          "coupon": "POTONG5K",
+          "discount": 5000,
+          "total": 50000,
+          "points_earned": 50,
+          "points_used": 50
+        },
+        {
+          "transaction_id": "TRX-0020",
+          "date": "2026-11-07",
+          "time": "17:30",
+          "items": [
+            {
+              "name": "Soto Ayam",
+              "qty": 1,
+              "price": 18000
+            },
+            {
+              "name": "Kopi Tubruk",
+              "qty": 1,
+              "price": 9000
+            }
+          ],
+          "subtotal": 27000,
+          "coupon": null,
+          "discount": 0,
+          "total": 27000,
+          "points_earned": 27,
+          "points_used": 0
+        }
+      ]
+    },
+    {
+      "member_id": "NRM-014",
+      "name": "Indah Permatasari",
+      "joined": "2026-10-02",
+      "points_on_1_november": 6,
+      "points_balance": 230,
+      "transactions": [
+        {
+          "transaction_id": "TRX-0017",
+          "date": "2026-11-06",
+          "time": "20:00",
+          "items": [
+            {
+              "name": "Tempe Mendoan",
+              "qty": 1,
+              "price": 10000
+            }
+          ],
+          "subtotal": 10000,
+          "coupon": null,
+          "discount": 0,
+          "total": 10000,
+          "points_earned": 10,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0044",
+          "date": "2026-11-14",
+          "time": "20:50",
+          "items": [
+            {
+              "name": "Ayam Goreng Lengkuas",
+              "qty": 1,
+              "price": 26000
+            },
+            {
+              "name": "Wedang Jahe",
+              "qty": 1,
+              "price": 10000
+            },
+            {
+              "name": "Soto Ayam",
+              "qty": 1,
+              "price": 18000
+            },
+            {
+              "name": "Es Jeruk",
+              "qty": 1,
+              "price": 8000
+            },
+            {
+              "name": "Tempe Mendoan",
+              "qty": 1,
+              "price": 10000
+            }
+          ],
+          "subtotal": 72000,
+          "coupon": null,
+          "discount": 0,
+          "total": 72000,
+          "points_earned": 72,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0057",
+          "date": "2026-11-21",
+          "time": "18:15",
+          "items": [
+            {
+              "name": "Soto Ayam",
+              "qty": 2,
+              "price": 18000
+            },
+            {
+              "name": "Wedang Jahe",
+              "qty": 2,
+              "price": 10000
+            }
+          ],
+          "subtotal": 56000,
+          "coupon": null,
+          "discount": 0,
+          "total": 56000,
+          "points_earned": 56,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0061",
+          "date": "2026-11-23",
+          "time": "12:20",
+          "items": [
+            {
+              "name": "Ayam Bakar Kecap",
+              "qty": 1,
+              "price": 28000
+            },
+            {
+              "name": "Wedang Jahe",
+              "qty": 1,
+              "price": 10000
+            }
+          ],
+          "subtotal": 38000,
+          "coupon": null,
+          "discount": 0,
+          "total": 38000,
+          "points_earned": 38,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0076",
+          "date": "2026-11-29",
+          "time": "17:35",
+          "items": [
+            {
+              "name": "Soto Ayam",
+              "qty": 1,
+              "price": 18000
+            },
+            {
+              "name": "Wedang Jahe",
+              "qty": 1,
+              "price": 10000
+            },
+            {
+              "name": "Tempe Mendoan",
+              "qty": 2,
+              "price": 10000
+            }
+          ],
+          "subtotal": 48000,
+          "coupon": null,
+          "discount": 0,
+          "total": 48000,
+          "points_earned": 48,
+          "points_used": 0
+        }
+      ]
+    },
+    {
+      "member_id": "NRM-015",
+      "name": "Dimas Aditya",
+      "joined": "2026-11-04",
+      "points_on_1_november": 0,
+      "points_balance": 217,
+      "transactions": [
+        {
+          "transaction_id": "TRX-0032",
+          "date": "2026-11-11",
+          "time": "12:25",
+          "items": [
+            {
+              "name": "Ayam Bakar Kecap",
+              "qty": 2,
+              "price": 28000
+            },
+            {
+              "name": "Es Jeruk",
+              "qty": 1,
+              "price": 8000
+            },
+            {
+              "name": "Kopi Tubruk",
+              "qty": 1,
+              "price": 9000
+            }
+          ],
+          "subtotal": 73000,
+          "coupon": null,
+          "discount": 0,
+          "total": 73000,
+          "points_earned": 73,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0051",
+          "date": "2026-11-17",
+          "time": "19:45",
+          "items": [
+            {
+              "name": "Nasi Uduk Telur",
+              "qty": 1,
+              "price": 14000
+            },
+            {
+              "name": "Es Jeruk",
+              "qty": 1,
+              "price": 8000
+            },
+            {
+              "name": "Bakwan Sayur",
+              "qty": 1,
+              "price": 8000
+            },
+            {
+              "name": "Tempe Mendoan",
+              "qty": 1,
+              "price": 10000
+            }
+          ],
+          "subtotal": 40000,
+          "coupon": null,
+          "discount": 0,
+          "total": 40000,
+          "points_earned": 40,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0053",
+          "date": "2026-11-18",
+          "time": "13:55",
+          "items": [
+            {
+              "name": "Ayam Bakar Kecap",
+              "qty": 1,
+              "price": 28000
+            }
+          ],
+          "subtotal": 28000,
+          "coupon": null,
+          "discount": 0,
+          "total": 28000,
+          "points_earned": 28,
+          "points_used": 0
+        },
+        {
+          "transaction_id": "TRX-0069",
+          "date": "2026-11-26",
+          "time": "12:35",
+          "items": [
+            {
+              "name": "Nasi Uduk Telur",
+              "qty": 3,
+              "price": 14000
+            },
+            {
+              "name": "Es Jeruk",
+              "qty": 3,
+              "price": 8000
+            },
+            {
+              "name": "Wedang Jahe",
+              "qty": 1,
+              "price": 10000
+            }
+          ],
+          "subtotal": 76000,
+          "coupon": null,
+          "discount": 0,
+          "total": 76000,
+          "points_earned": 76,
+          "points_used": 0
+        }
+      ]
+    }
+  ]
+}

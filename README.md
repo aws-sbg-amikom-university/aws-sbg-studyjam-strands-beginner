@@ -23,6 +23,8 @@ agent/
   rag.py             reads the menu PDF and searches it
 data/
   menu.pdf           menu of "Warung Nirmala", 16 dishes
+  members.json       15 members and their purchases in November, for the mini challenge
+  members.xlsx       the same member data as a spreadsheet, to look at
   menu_index.json    search index, created automatically
 scripts/             helpers used by the setup
 requirements.txt     packages the setup installs
@@ -151,21 +153,21 @@ Ask `"what food do you have?"` first. The agent does not know, because its menu 
 <details>
 <summary>Wait for the presenter before you open this</summary>
 
-**The task.** Warung Nirmala needs a new helper. In a team of 2 or 3, build **one new tool** that solves a real problem for a customer or the owner.
+**The task.** Warung Nirmala has a membership program called Nirmala Member. In a team of 2 or 3, build **one new tool** that uses the member data to solve a real problem for a member or the owner.
 
 **The rules**
 
-- Your tool must use the menu data.
+- Your tool must use the member data in `data/members.json`. You can use the menu too. Open `data/members.xlsx` to see what is inside.
 - No extra packages and no other APIs.
 - AI help is allowed, but every member must be able to explain your code.
 
 **How to start**
 
-1. Open [`tools/my_tool.py`](tools/my_tool.py) and follow the numbered comments.
+1. Open [`tools/my_tool.py`](tools/my_tool.py). Rename the function, write what it does and when to use it, then write your code.
 2. Switch on `my_tool,` in `agent/agent.py`. Keep that line as it is, even after you rename your function.
 3. Ask the agent a question that needs your tool.
 
-**Ideas:** what can I buy with Rp 20.000, the total price of an order, or a random lunch picker.
+**Ideas:** how many points an order will earn, the busiest day of the week, or the most popular time of day.
 
 **Scoring**
 
